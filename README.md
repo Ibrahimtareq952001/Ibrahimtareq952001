@@ -1,140 +1,40 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ibrahim%20Tareq&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Junior%20Software%20Engineer%20%E2%80%94%20Building%20Systems%20That%20Scale&descAlignY=58&descSize=18&descColor=cbd5e1"/>
+## Hi, I'm Ibrahim Tareq
 
-<div align="center">
+Software engineer in Alexandria, Egypt. I build backend systems, data pipelines and multi-tenant SaaS.
+Computer Engineering graduate, Alexandria University (2026). **Open to relocation and available immediately.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=650&lines=Distributed+Systems+%7C+Stream+Processing+%7C+Kafka+%26+Spark;Full-Stack+SaaS+%7C+TypeScript+%7C+React+%7C+Node.js;HPC+%7C+OpenMP+%26+MPI+%E2%80%94+14.1%C3%97+parallel+speedup;ML+%2F+NLP+%7C+Transformers+%7C+Q-LoRA+%7C+DPO;Computer+Engineering+%40+Alexandria+University+2026" alt="Typing SVG" />
+**[Portfolio](https://ibrahimtareq952001.github.io)** &nbsp;|&nbsp;
+**[Résumé (PDF)](https://ibrahimtareq952001.github.io/resume.pdf)** &nbsp;|&nbsp;
+[LinkedIn](https://www.linkedin.com/in/ibrahimtareq9) &nbsp;|&nbsp;
+[Email](mailto:ibrahimtareq952@gmail.com) &nbsp;|&nbsp;
+[Medium](https://medium.com/@ibrahimtarek_20588)
 
-<br/>
+### What I'm working on
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ibrahim-tareq-aaa403223/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ibrahimtareq952@gmail.com)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ibrahimtarek_20588)
-[![Resume](https://img.shields.io/badge/Resume_PDF-008080?style=for-the-badge&logo=latex&logoColor=white)](https://github.com/Ibrahimtareq952001/Resume/raw/main/resume.pdf)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-00B140?style=for-the-badge&logo=indeed&logoColor=white)
-![Profile Views](https://komarev.com/ghpvc/?username=Ibrahimtareq952001&color=38bdf8&style=for-the-badge&label=PROFILE+VIEWS)
+I co-founded **Daleelak**, a cloud ERP (accounting, sales and purchasing, inventory) for small businesses in Saudi Arabia, and I'm its founding engineer. The code is private; launch is targeted for 2027.
 
-</div>
+- ZATCA Phase 1 and 2 e-invoicing: UBL XML invoices, ECDSA signing, and the invoice hash chain (ICV, PIH, UUID) with an issuing unit per branch
+- Tenant isolation enforced in the database with PostgreSQL row-level security
+- An append-only audit log enforced by database triggers, and signing keys under AES-256-GCM envelope encryption
 
----
+Java, Spring Boot, PostgreSQL, Docker, React, TypeScript
 
-## 👨‍💻 About Me
+### Selected projects
 
-```typescript
-const ibrahim = {
-  location:   "Alexandria, Egypt 🇪🇬",
-  education:  "B.S. Computer & System Engineering — Alexandria University (2026)",
-  focus:      ["Distributed Systems", "Full-Stack SaaS", "HPC", "ML / NLP"],
-  currentlyBuilding: "Contabo Cloud Portal — multi-tenant VPS reseller + CD platform",
-  openToWork:  true,
-  lookingFor: "Entry-level Software Engineering role",
-  funFact:    "I parallelized a 3D seismic solver to 14.1× speedup with MPI 🚀",
-};
-```
+| Project | What it is | Built with |
+|---|---|---|
+| [Contabo Cloud Portal](https://github.com/Ibrahimtareq952001/CloudDeploy) | Graduation project. Multi-tenant cloud reseller platform with Heroku-style Git deployments and three-tier RBAC | TypeScript, React, Node.js, PostgreSQL, Docker |
+| [IoT Weather Station Monitoring](https://github.com/Ibrahimtareq952001/IoT-Weather-Station-Monitoring-Platform) | Ten stations streaming into Kafka, anomaly detection in Kafka Streams, Bitcask and Parquet storage, deployed on Kubernetes | Java, Kafka, Elasticsearch, Kubernetes |
+| [TPC-H data warehouse](https://github.com/Ibrahimtareq952001/OLAP) | ELT from MySQL into a Spark star schema, about 19.5× faster queries than the MySQL baseline | Python, Spark, NiFi, Parquet |
+| Reverse Time Migration solver | 3D seismic wave-equation solver: 7.2× on 8 cores with OpenMP, 14.1× on 16 cores with MPI (course project, source not public) | C, OpenMP, MPI, HDF5 |
+| [Java-to-bytecode compiler](https://github.com/Ibrahimtareq952001/Compilar-Generator) | Lexer built from regular expressions (NFA to DFA) and an LL(1) parser | C++ |
+| [NLP labs](https://github.com/Ibrahimtareq952001/Natural-Language-Processing-Labs) | Emotion classifier (94% macro-F1), NER, Transformer translation, Q-LoRA and DPO fine-tuning of Qwen 1.5B | Python, PyTorch, Hugging Face |
 
----
+### Tools I use
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ibrahimtareq952001/Ibrahimtareq952001/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ibrahimtareq952001/Ibrahimtareq952001/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Ibrahimtareq952001/Ibrahimtareq952001/output/github-contribution-grid-snake-dark.svg">
-</picture>
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,ts,js,python,cpp,c,bash&theme=dark" />
-
-**Web & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,postgres,mysql,redis&theme=dark" />
-
-**Distributed Systems & DevOps**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,kafka&theme=dark" />
-
-**HPC**
-
-![OpenMP](https://img.shields.io/badge/OpenMP-0099CC?style=flat-square&logoColor=white)
-![MPI](https://img.shields.io/badge/MPI-8B0000?style=flat-square&logoColor=white)
-![HDF5](https://img.shields.io/badge/HDF5-EE0000?style=flat-square&logoColor=white)
-
-**ML / AI & Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
-
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![Apache NiFi](https://img.shields.io/badge/Apache_NiFi-017CEE?style=flat-square&logo=apache&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-E8478B?style=flat-square&logo=kibana&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Weights & Biases](https://img.shields.io/badge/W%26B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🔗 Project | 💡 What it does | ⚡ Stack |
-|-----------|----------------|---------|
-| [**Contabo Cloud Portal**](https://github.com/Ibrahimtareq952001/CloudDeploy) | Multi-tenant SaaS — resellers manage VPS + Git-based CD pipeline, 3-tier RBAC | `TypeScript` `React` `Node.js` `PostgreSQL` `Docker` |
-| [**IoT Weather Station**](https://github.com/Ibrahimtareq952001/IoT-Weather-Station-Monitoring-Platform) | 10-station pipeline: Kafka → Kafka Streams → BitCask/Parquet → Kubernetes | `Java` `Kafka` `ElasticSearch` `Kibana` `K8s` |
-| [**TPC-H Data Warehouse**](https://github.com/Ibrahimtareq952001/OLAP) | MySQL → Spark ELT — **19.5× query speedup** over baseline | `Python` `Apache Spark` `NiFi` `Parquet` |
-| **RTM Wave Solver** *(🔒 private)* | 3D seismic solver — OpenMP **7.2×** · MPI **14.1×** speedup | `C` `OpenMP` `MPI` `HDF5` |
-| [**Java-to-Bytecode Compiler**](https://github.com/Ibrahimtareq952001/Compilar-Generator) | NFA→DFA lexer + LL(1) parser — full compiler pipeline in C++ | `C++` `Finite Automata` `CFG` |
-| [**NLP Course Labs**](https://github.com/Ibrahimtareq952001/Natural-Language-Processing-Labs) | N-grams → Word2Vec → Transformer NMT → Q-LoRA + DPO fine-tuning | `PyTorch` `HuggingFace` `PEFT` `wandb` |
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ibrahimtareq952001&theme=tokyonight" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ibrahimtareq952001&theme=tokyonight" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ibrahimtareq952001&theme=tokyonight&utcOffset=2" />
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ibrahimtareq952001&theme=tokyonight" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Ibrahimtareq952001&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github.com/DenverCoder1/github-readme-streak-stats)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Ibrahim's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ibrahimtareq952001&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+**Languages:** Java, TypeScript, JavaScript, Python, C/C++, SQL<br>
+**Backend and web:** Spring Boot, Node.js, React, REST APIs<br>
+**Data and streaming:** Kafka, Kafka Streams, Apache Spark, Apache NiFi, Elasticsearch<br>
+**Databases:** PostgreSQL, MySQL, Oracle Database, Cassandra<br>
+**DevOps:** Docker, Kubernetes, Linux, Git, GitHub Actions<br>
+**ML and HPC:** PyTorch, Hugging Face, OpenMP, MPI
