@@ -9,7 +9,7 @@
 <br /><br />
 
 <a href="https://ibrahimtareq952001.github.io"><img src="https://img.shields.io/badge/Portfolio-0B6A8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://ibrahimtareq952001.github.io/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-1E90B8?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé (PDF)" /></a>
+<a href="https://ibrahimtareq952001.github.io/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-1E90B8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Résumé (PDF)" /></a>
 <a href="https://www.linkedin.com/in/ibrahimtareq9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:ibrahimtareq952@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://medium.com/@ibrahimtarek_20588"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -62,16 +62,22 @@ public class Ibrahim {
 
 **Data and databases**<br />
 <img src="https://skillicons.dev/icons?i=kafka,elasticsearch,postgres,mysql&theme=dark" alt="Kafka, Elasticsearch, PostgreSQL, MySQL" />
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" height="48" alt="Apache Spark" />
-<img src="https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white" height="48" alt="Cassandra" />
 
 **DevOps**<br />
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,githubactions,maven&theme=dark" alt="Docker, Kubernetes, Linux, Git, GitHub Actions, Maven" />
 
 **ML and HPC**<br />
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch, scikit-learn" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="48" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/OpenMP_%2F_MPI-00599C?style=for-the-badge&logo=c&logoColor=white" height="48" alt="OpenMP and MPI" />
+
+**Also**<br />
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
+<img src="https://img.shields.io/badge/Kafka_Streams-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka Streams" />
+<img src="https://img.shields.io/badge/Apache_NiFi-728E9B?style=flat-square&logo=apache&logoColor=white" alt="Apache NiFi" />
+<img src="https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white" alt="Cassandra" />
+<img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Database" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/OpenMP-00599C?style=flat-square" alt="OpenMP" />
+<img src="https://img.shields.io/badge/MPI-5C2D91?style=flat-square" alt="MPI" />
 
 </div>
 
